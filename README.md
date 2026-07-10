@@ -21,7 +21,7 @@
 ---
 
 ### ⚡ Currently Working On
-- **Frontend Development:** Mastering advanced **JavaScript** workflows, user interface optimization, and responsive frontend architectures to ensure seamless data flow[cite: 1].
+- **Frontend Development:** Mastering advanced **JavaScript** workflows, user interface optimization, and responsive frontend architectures to ensure seamless data flow.
   #### 🛒 [FreshCart](https://github.com/myrson2/FreshCart) | JavaScript
   - **Role:** Developing a standalone, client-side dynamic shopping cart application.
   - **Impact:** Implementing vanilla JavaScript logic to master DOM manipulation, event handling, and real-time state management without reliance on frameworks.
