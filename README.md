@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hi there, I'm Jose Myrson O. Beros! 👋
-### Aspiring AI & Software Engineer | System Architect
+### Aspiring AI & Software Engineer | Full Stack 
 [Facebook](https://www.facebook.com/myrson.beros.7) &nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp; [Email](mailto:beros.josemyrson.oreo1@mail.com) &nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp; 📱 (+63) 906-449-5279
 </div>
 
