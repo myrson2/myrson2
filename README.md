@@ -6,7 +6,7 @@
 </div>
 
 ### 🎯 My Niche
-> **"I bridge the gap between abstract business problems and scalable software architecture. By combining a systems-first engineering mindset with structured logic, I design blueprints that transform complex workflows into highly efficient, real-world digital solutions—all while maintaining a passion for building fun, creative side projects purely for the joy of building and continuous learning."**
+**"I bridge the gap between abstract business problems and scalable software architecture. By combining a systems-first engineering mindset with structured logic, I design blueprints that transform complex workflows into highly efficient, real-world digital solutions—all while maintaining a passion for building fun, creative side projects purely for the joy of building and continuous learning."**
 
 ---
 
