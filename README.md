@@ -12,7 +12,7 @@
 
 ### 🛠️ Technical Stack
 
-- **Languages:** `Java`, `JavaScript (ES6+)`, `HTML5`, `CSS3`, `MySQL`
+- **Languages:** `Java`, `Python`, `JavaScript (ES6+)`, `HTML5`, `CSS3`, `MySQL`
 - **AI Tools & Assisted Engineering:** `Cursor`, `Antigravity`, `LLM Prompt Engineering`
 - **Core Engineering:** `Object-Oriented Programming (OOP)`, `System Design Basics`, `Version Control (Git/GitHub)`
 - **Design & UX:** `Figma (Prototyping & Wireframing)`
